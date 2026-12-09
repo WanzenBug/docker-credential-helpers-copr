@@ -7,8 +7,8 @@
 
 # https://github.com/docker/docker-credential-helpers
 %global goipath         github.com/docker/docker-credential-helpers
-%global tag             v0.9.13
-Version:                0.9.13
+%global tag             v0.9.14
+Version:                0.9.14
 
 %gometa -L -f
 
